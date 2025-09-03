@@ -1,0 +1,32 @@
+/* Skill Bars */
+.skill-bar {
+  margin: 20px auto;
+  max-width: 500px;
+  text-align: left;
+}
+
+.skill-bar p {
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: var(--dark);
+}
+
+.bar {
+  background: #ddd;
+  border-radius: 25px;
+  overflow: hidden;
+  height: 20px;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  border-radius: 25px;
+  animation: fillBar 2s ease-out;
+}
+
+@keyframes fillBar {
+  from { width: 0; }
+  to { width: var(--target-width); }
+}
